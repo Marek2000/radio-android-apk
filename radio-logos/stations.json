@@ -3,6 +3,234 @@
   "updatedAt": "2026-12-06",
   "stations": [
     {
+      "id": "akademickie-radio-index",
+      "name": "Akademickie Radio Index",
+      "aliases": [],
+      "logo": "akademickie-radio-index.webp"
+    },
+    {
+      "id": "akademickie-radio-kampus-97-1-fm",
+      "name": "Akademickie Radio Kampus 97 1 Fm",
+      "aliases": [],
+      "logo": "akademickie-radio-kampus-97-1-fm.webp"
+    },
+    {
+      "id": "akademickie-radio-luz",
+      "name": "Akademickie Radio Luz",
+      "aliases": [],
+      "logo": "akademickie-radio-luz.webp"
+    },
+    {
+      "id": "antyradio",
+      "name": "Antyradio",
+      "aliases": [],
+      "logo": "antyradio.webp"
+    },
+    {
+      "id": "bon-ton-radio",
+      "name": "Bon Ton Radio",
+      "aliases": [],
+      "logo": "bon-ton-radio.webp"
+    },
+    {
+      "id": "external-service",
+      "name": "External Service",
+      "aliases": [],
+      "logo": "external-service.webp"
+    },
+    {
+      "id": "katolickie-radio-ain-karim",
+      "name": "Katolickie Radio Ain Karim",
+      "aliases": [],
+      "logo": "katolickie-radio-ain-karim.webp"
+    },
+    {
+      "id": "katolickie-radio-diecezji-plockiej",
+      "name": "Katolickie Radio Diecezji Płockiej",
+      "aliases": [],
+      "logo": "katolickie-radio-diecezji-plockiej.webp"
+    },
+    {
+      "id": "katolickie-radio-plock",
+      "name": "Katolickie Radio Płock",
+      "aliases": [],
+      "logo": "katolickie-radio-plock.webp"
+    },
+    {
+      "id": "katolickie-radio-podlasie",
+      "name": "Katolickie Radio Podlasie",
+      "aliases": [],
+      "logo": "katolickie-radio-podlasie.webp"
+    },
+    {
+      "id": "katolickie-radio-zamosc",
+      "name": "Katolickie Radio Zamość",
+      "aliases": [],
+      "logo": "katolickie-radio-zamosc.webp"
+    },
+    {
+      "id": "katolickie-radio-zbrosza-duza",
+      "name": "Katolickie Radio Zbrosza Duża",
+      "aliases": [],
+      "logo": "katolickie-radio-zbrosza-duza.webp"
+    },
+    {
+      "id": "m-c-radio",
+      "name": "M C Radio",
+      "aliases": [],
+      "logo": "m-c-radio.webp"
+    },
+    {
+      "id": "muzyczne-radio",
+      "name": "Muzyczne Radio",
+      "aliases": [],
+      "logo": "muzyczne-radio.webp"
+    },
+    {
+      "id": "nasze-radio",
+      "name": "Nasze Radio",
+      "aliases": [],
+      "logo": "nasze-radio.webp"
+    },
+    {
+      "id": "polskie-radio",
+      "name": "Polskie Radio",
+      "aliases": [],
+      "logo": "polskie-radio.webp"
+    },
+    {
+      "id": "polskie-radio-24",
+      "name": "Polskie Radio 24",
+      "aliases": [],
+      "logo": "polskie-radio-24.webp"
+    },
+    {
+      "id": "polskie-radio-czworka",
+      "name": "Polskie Radio Czwórka",
+      "aliases": [],
+      "logo": "polskie-radio-czworka.webp"
+    },
+    {
+      "id": "polskie-radio-dwojka",
+      "name": "Polskie Radio Dwojka",
+      "aliases": [],
+      "logo": "polskie-radio-dwojka.webp"
+    },
+    {
+      "id": "polskie-radio-jedynka",
+      "name": "Polskie Radio Jedynka",
+      "aliases": [],
+      "logo": "polskie-radio-jedynka.webp"
+    },
+    {
+      "id": "polskie-radio-katowice",
+      "name": "Polskie Radio Katowice",
+      "aliases": [],
+      "logo": "polskie-radio-katowice.webp"
+    },
+    {
+      "id": "polskie-radio-olsztyn",
+      "name": "Polskie Radio Olsztyn",
+      "aliases": [],
+      "logo": "polskie-radio-olsztyn.webp"
+    },
+    {
+      "id": "polskie-radio-pomorza-i-kujaw",
+      "name": "Polskie Radio Pomorza I Kujaw",
+      "aliases": [],
+      "logo": "polskie-radio-pomorza-i-kujaw.webp"
+    },
+    {
+      "id": "polskie-radio-rzeszow",
+      "name": "Polskie Radio Rzeszów",
+      "aliases": [],
+      "logo": "polskie-radio-rzeszow.webp"
+    },
+    {
+      "id": "polskie-radio-trojka",
+      "name": "Polskie Radio Trójka",
+      "aliases": [],
+      "logo": "polskie-radio-trojka.webp"
+    },
+    {
+      "id": "pr-radio-krakow",
+      "name": "Pr Radio Kraków",
+      "aliases": [],
+      "logo": "pr-radio-krakow.webp"
+    },
+    {
+      "id": "radio-5",
+      "name": "Radio 5",
+      "aliases": [],
+      "logo": "radio-5.webp"
+    },
+    {
+      "id": "radio-7",
+      "name": "Radio 7",
+      "aliases": [],
+      "logo": "radio-7.webp"
+    },
+    {
+      "id": "radio-90",
+      "name": "Radio 90",
+      "aliases": [],
+      "logo": "radio-90.webp"
+    },
+    {
+      "id": "radio-94i4-fm",
+      "name": "Radio 94I4 Fm",
+      "aliases": [],
+      "logo": "radio-94i4-fm.webp"
+    },
+    {
+      "id": "radio-afera",
+      "name": "Radio Afera",
+      "aliases": [],
+      "logo": "radio-afera.webp"
+    },
+    {
+      "id": "radio-akadera",
+      "name": "Radio Akadera",
+      "aliases": [],
+      "logo": "radio-akadera.webp"
+    },
+    {
+      "id": "radio-alex",
+      "name": "Radio Alex",
+      "aliases": [],
+      "logo": "radio-alex.webp"
+    },
+    {
+      "id": "radio-alfa",
+      "name": "Radio Alfa",
+      "aliases": [],
+      "logo": "radio-alfa.webp"
+    },
+    {
+      "id": "radio-aniol-beskidow",
+      "name": "Radio Anioł Beskidów",
+      "aliases": [],
+      "logo": "radio-aniol-beskidow.webp"
+    },
+    {
+      "id": "radio-bajka",
+      "name": "Radio Bajka",
+      "aliases": [],
+      "logo": "radio-bajka.webp"
+    },
+    {
+      "id": "radio-bartoszyce",
+      "name": "Radio Bartoszyce",
+      "aliases": [],
+      "logo": "radio-bartoszyce.webp"
+    },
+    {
+      "id": "radio-bayer-fm",
+      "name": "Radio Bayer Fm",
+      "aliases": [],
+      "logo": "radio-bayer-fm.webp"
+    },
+    {
       "id": "radio-bialystok",
       "name": "Radio Białystok",
       "aliases": [
@@ -11,12 +239,549 @@
       "logo": "radio-bialystok.webp"
     },
     {
+      "id": "radio-bielsko",
+      "name": "Radio Bielsko",
+      "aliases": [],
+      "logo": "radio-bielsko.webp"
+    },
+    {
+      "id": "radio-blue-fm-103-4",
+      "name": "Radio Blue Fm 103 4",
+      "aliases": [],
+      "logo": "radio-blue-fm-103-4.webp"
+    },
+    {
+      "id": "radio-bogatynia-104-8",
+      "name": "Radio Bogatynia 104 8",
+      "aliases": [],
+      "logo": "radio-bogatynia-104-8.webp"
+    },
+    {
+      "id": "radio-bogoria",
+      "name": "Radio Bogoria",
+      "aliases": [],
+      "logo": "radio-bogoria.webp"
+    },
+    {
+      "id": "radio-ccm",
+      "name": "Radio Ccm",
+      "aliases": [],
+      "logo": "radio-ccm.webp"
+    },
+    {
+      "id": "radio-centrum",
+      "name": "Radio Centrum",
+      "aliases": [],
+      "logo": "radio-centrum.webp"
+    },
+    {
+      "id": "radio-centrum-lublin",
+      "name": "Radio Centrum Lublin",
+      "aliases": [],
+      "logo": "radio-centrum-lublin.webp"
+    },
+    {
+      "id": "radio-dla-ciebie",
+      "name": "Radio Dla Ciebie",
+      "aliases": [],
+      "logo": "radio-dla-ciebie.webp"
+    },
+    {
+      "id": "radio-doxa",
+      "name": "Radio Doxa",
+      "aliases": [],
+      "logo": "radio-doxa.webp"
+    },
+    {
+      "id": "radio-elka",
+      "name": "Radio Elka",
+      "aliases": [],
+      "logo": "radio-elka.webp"
+    },
+    {
+      "id": "radio-em",
+      "name": "Radio Em",
+      "aliases": [],
+      "logo": "radio-em.webp"
+    },
+    {
+      "id": "radio-emaus",
+      "name": "Radio Emaus",
+      "aliases": [],
+      "logo": "radio-emaus.webp"
+    },
+    {
+      "id": "radio-er-87-9-fm",
+      "name": "Radio Er 87 9 Fm",
+      "aliases": [],
+      "logo": "radio-er-87-9-fm.webp"
+    },
+    {
+      "id": "radio-eska",
+      "name": "Radio Eska",
+      "aliases": [],
+      "logo": "radio-eska.webp"
+    },
+    {
+      "id": "radio-express-92-3-fm",
+      "name": "Radio Express 92 3 Fm",
+      "aliases": [],
+      "logo": "radio-express-92-3-fm.webp"
+    },
+    {
+      "id": "radio-fama",
+      "name": "Radio Fama",
+      "aliases": [],
+      "logo": "radio-fama.webp"
+    },
+    {
+      "id": "radio-fara",
+      "name": "Radio Fara",
+      "aliases": [],
+      "logo": "radio-fara.webp"
+    },
+    {
+      "id": "radio-fest",
+      "name": "Radio Fest",
+      "aliases": [],
+      "logo": "radio-fest.webp"
+    },
+    {
+      "id": "radio-fiat",
+      "name": "Radio Fiat",
+      "aliases": [],
+      "logo": "radio-fiat.webp"
+    },
+    {
+      "id": "radio-freee",
+      "name": "Radio Freee",
+      "aliases": [],
+      "logo": "radio-freee.webp"
+    },
+    {
+      "id": "radio-gdansk",
+      "name": "Radio Gdańsk",
+      "aliases": [],
+      "logo": "radio-gdansk.webp"
+    },
+    {
+      "id": "radio-glos",
+      "name": "Radio Głos",
+      "aliases": [],
+      "logo": "radio-glos.webp"
+    },
+    {
+      "id": "radio-gniezno",
+      "name": "Radio Gniezno",
+      "aliases": [],
+      "logo": "radio-gniezno.webp"
+    },
+    {
+      "id": "radio-gorzow",
+      "name": "Radio Gorzów",
+      "aliases": [],
+      "logo": "radio-gorzow.webp"
+    },
+    {
+      "id": "radio-gra",
+      "name": "Radio Gra",
+      "aliases": [],
+      "logo": "radio-gra.webp"
+    },
+    {
+      "id": "radio-hit",
+      "name": "Radio Hit",
+      "aliases": [],
+      "logo": "radio-hit.webp"
+    },
+    {
+      "id": "radio-hobby",
+      "name": "Radio Hobby",
+      "aliases": [],
+      "logo": "radio-hobby.webp"
+    },
+    {
+      "id": "radio-i",
+      "name": "Radio I",
+      "aliases": [],
+      "logo": "radio-i.webp"
+    },
+    {
+      "id": "radio-jard-2",
+      "name": "Radio Jard 2",
+      "aliases": [],
+      "logo": "radio-jard-2.webp"
+    },
+    {
+      "id": "radio-jard-89-2-fm",
+      "name": "Radio Jard 89 2 Fm",
+      "aliases": [],
+      "logo": "radio-jard-89-2-fm.webp"
+    },
+    {
+      "id": "radio-jasna-gora",
+      "name": "Radio Jasna Góra",
+      "aliases": [],
+      "logo": "radio-jasna-gora.webp"
+    },
+    {
+      "id": "radio-jura-93-8-fm",
+      "name": "Radio Jura 93 8 Fm",
+      "aliases": [],
+      "logo": "radio-jura-93-8-fm.webp"
+    },
+    {
+      "id": "radio-jutrzenka",
+      "name": "Radio Jutrzenka",
+      "aliases": [],
+      "logo": "radio-jutrzenka.webp"
+    },
+    {
+      "id": "radio-kaszebe",
+      "name": "Radio Kaszëbë",
+      "aliases": [],
+      "logo": "radio-kaszebe.webp"
+    },
+    {
+      "id": "radio-katolickie-rodzina",
+      "name": "Radio Katolickie Rodzina",
+      "aliases": [],
+      "logo": "radio-katolickie-rodzina.webp"
+    },
+    {
+      "id": "radio-kielce",
+      "name": "Radio Kielce",
+      "aliases": [],
+      "logo": "radio-kielce.webp"
+    },
+    {
+      "id": "radio-kolobrzeg",
+      "name": "Radio Kołobrzeg",
+      "aliases": [],
+      "logo": "radio-kolobrzeg.webp"
+    },
+    {
+      "id": "radio-kolor",
+      "name": "Radio Kolor",
+      "aliases": [],
+      "logo": "radio-kolor.webp"
+    },
+    {
+      "id": "radio-konin",
+      "name": "Radio Konin",
+      "aliases": [],
+      "logo": "radio-konin.webp"
+    },
+    {
+      "id": "radio-koszalin",
+      "name": "Radio Koszalin",
+      "aliases": [],
+      "logo": "radio-koszalin.webp"
+    },
+    {
+      "id": "radio-krk-fm",
+      "name": "Radio Krk Fm",
+      "aliases": [],
+      "logo": "radio-krk-fm.webp"
+    },
+    {
+      "id": "radio-leliwa",
+      "name": "Radio Leliwa",
+      "aliases": [],
+      "logo": "radio-leliwa.webp"
+    },
+    {
+      "id": "radio-lodz",
+      "name": "Radio Łódź",
+      "aliases": [],
+      "logo": "radio-lodz.webp"
+    },
+    {
+      "id": "radio-lublin",
+      "name": "Radio Lublin",
+      "aliases": [],
+      "logo": "radio-lublin.webp"
+    },
+    {
+      "id": "radio-malbork",
+      "name": "Radio Malbork",
+      "aliases": [],
+      "logo": "radio-malbork.webp"
+    },
+    {
+      "id": "radio-maryja",
+      "name": "Radio Maryja",
+      "aliases": [],
+      "logo": "radio-maryja.webp"
+    },
+    {
+      "id": "radio-mazowsze",
+      "name": "Radio Mazowsze",
+      "aliases": [],
+      "logo": "radio-mazowsze.webp"
+    },
+    {
+      "id": "radio-mazury",
+      "name": "Radio Mazury",
+      "aliases": [],
+      "logo": "radio-mazury.webp"
+    },
+    {
+      "id": "radio-merkury",
+      "name": "Radio Merkury",
+      "aliases": [],
+      "logo": "radio-merkury.webp"
+    },
+    {
+      "id": "radio-na-stoku",
+      "name": "Radio Na Stoku",
+      "aliases": [
+        "Radio Na Stoku 94.8 FM",
+        "Radio Na Stoku 94,8 FM"
+      ],
+      "logo": "radio-na-stoku.webp"
+    },
+    {
+      "id": "radio-nadzieja",
+      "name": "Radio Nadzieja",
+      "aliases": [],
+      "logo": "radio-nadzieja.webp"
+    },
+    {
+      "id": "radio-naklo",
+      "name": "Radio Nakło",
+      "aliases": [],
+      "logo": "radio-naklo.webp"
+    },
+    {
+      "id": "radio-niepokalanow",
+      "name": "Radio Niepokalanów",
+      "aliases": [],
+      "logo": "radio-niepokalanow.webp"
+    },
+    {
+      "id": "radio-nostalgia",
+      "name": "Radio Nostalgia",
+      "aliases": [],
+      "logo": "radio-nostalgia.webp"
+    },
+    {
+      "id": "radio-nysa-fm",
+      "name": "Radio Nysa Fm",
+      "aliases": [],
+      "logo": "radio-nysa-fm.webp"
+    },
+    {
+      "id": "radio-odolanow",
+      "name": "Radio Odolanów",
+      "aliases": [],
+      "logo": "radio-odolanow.webp"
+    },
+    {
+      "id": "radio-oko",
+      "name": "Radio Oko",
+      "aliases": [],
+      "logo": "radio-oko.webp"
+    },
+    {
+      "id": "radio-opatow",
+      "name": "Radio Opatów",
+      "aliases": [],
+      "logo": "radio-opatow.webp"
+    },
+    {
       "id": "radio-opole",
       "name": "Radio Opole",
       "aliases": [
         "Polskie Radio Opole"
       ],
       "logo": "radio-opole.webp"
+    },
+    {
+      "id": "radio-orthodoxia",
+      "name": "Radio Orthodoxia",
+      "aliases": [],
+      "logo": "radio-orthodoxia.webp"
+    },
+    {
+      "id": "radio-parada",
+      "name": "Radio Parada",
+      "aliases": [],
+      "logo": "radio-parada.webp"
+    },
+    {
+      "id": "radio-park-fm",
+      "name": "Radio Park Fm",
+      "aliases": [],
+      "logo": "radio-park-fm.webp"
+    },
+    {
+      "id": "radio-piekary",
+      "name": "Radio Piekary",
+      "aliases": [],
+      "logo": "radio-piekary.webp"
+    },
+    {
+      "id": "radio-plus",
+      "name": "Radio Plus",
+      "aliases": [],
+      "logo": "radio-plus.webp"
+    },
+    {
+      "id": "radio-poland",
+      "name": "Radio Poland",
+      "aliases": [],
+      "logo": "radio-poland.webp"
+    },
+    {
+      "id": "radio-racja",
+      "name": "Radio Racja",
+      "aliases": [],
+      "logo": "radio-racja.webp"
+    },
+    {
+      "id": "radio-ram",
+      "name": "Radio Ram",
+      "aliases": [],
+      "logo": "radio-ram.webp"
+    },
+    {
+      "id": "radio-rdn-malopolska",
+      "name": "Radio Rdn Małopolska",
+      "aliases": [],
+      "logo": "radio-rdn-malopolska.webp"
+    },
+    {
+      "id": "radio-rdn-nowy-sacz",
+      "name": "Radio Rdn Nowy Sącz",
+      "aliases": [],
+      "logo": "radio-rdn-nowy-sacz.webp"
+    },
+    {
+      "id": "radio-rekord-fm",
+      "name": "Radio Rekord Fm",
+      "aliases": [],
+      "logo": "radio-rekord-fm.webp"
+    },
+    {
+      "id": "radio-rsc",
+      "name": "Radio Rsc",
+      "aliases": [],
+      "logo": "radio-rsc.webp"
+    },
+    {
+      "id": "radio-rytm",
+      "name": "Radio Rytm",
+      "aliases": [],
+      "logo": "radio-rytm.webp"
+    },
+    {
+      "id": "radio-silesia",
+      "name": "Radio Silesia",
+      "aliases": [],
+      "logo": "radio-silesia.webp"
+    },
+    {
+      "id": "radio-stargard",
+      "name": "Radio Stargard",
+      "aliases": [],
+      "logo": "radio-stargard.webp"
+    },
+    {
+      "id": "radio-strefa-fm",
+      "name": "Radio Strefa Fm",
+      "aliases": [],
+      "logo": "radio-strefa-fm.webp"
+    },
+    {
+      "id": "radio-sud",
+      "name": "Radio Sud",
+      "aliases": [],
+      "logo": "radio-sud.webp"
+    },
+    {
+      "id": "radio-sudety-96-4-fm",
+      "name": "Radio Sudety 96 4 Fm",
+      "aliases": [],
+      "logo": "radio-sudety-96-4-fm.webp"
+    },
+    {
+      "id": "radio-szczecin",
+      "name": "Radio Szczecin",
+      "aliases": [],
+      "logo": "radio-szczecin.webp"
+    },
+    {
+      "id": "radio-traffic-fm",
+      "name": "Radio Traffic Fm",
+      "aliases": [],
+      "logo": "radio-traffic-fm.webp"
+    },
+    {
+      "id": "radio-vanessa",
+      "name": "Radio Vanessa",
+      "aliases": [],
+      "logo": "radio-vanessa.webp"
+    },
+    {
+      "id": "radio-victoria",
+      "name": "Radio Victoria",
+      "aliases": [],
+      "logo": "radio-victoria.webp"
+    },
+    {
+      "id": "radio-vox-fm",
+      "name": "Radio Vox Fm",
+      "aliases": [],
+      "logo": "radio-vox-fm.webp"
+    },
+    {
+      "id": "radio-warszawa",
+      "name": "Radio Warszawa",
+      "aliases": [],
+      "logo": "radio-warszawa.webp"
+    },
+    {
+      "id": "radio-wawa",
+      "name": "Radio Wawa",
+      "aliases": [],
+      "logo": "radio-wawa.webp"
+    },
+    {
+      "id": "radio-weekend",
+      "name": "Radio Weekend",
+      "aliases": [],
+      "logo": "radio-weekend.webp"
+    },
+    {
+      "id": "radio-wroclaw",
+      "name": "Radio Wrocław",
+      "aliases": [],
+      "logo": "radio-wroclaw.webp"
+    },
+    {
+      "id": "radio-zachod",
+      "name": "Radio Zachód",
+      "aliases": [],
+      "logo": "radio-zachod.webp"
+    },
+    {
+      "id": "radio-zet",
+      "name": "Radio Zet",
+      "aliases": [],
+      "logo": "radio-zet.webp"
+    },
+    {
+      "id": "radio-zet-gold",
+      "name": "Radio Zet Gold",
+      "aliases": [],
+      "logo": "radio-zet-gold.webp"
+    },
+    {
+      "id": "radio-zielona-gora",
+      "name": "Radio Zielona Góra",
+      "aliases": [],
+      "logo": "radio-zielona-gora.webp"
     },
     {
       "id": "radio-zlote-przeboje",
@@ -30,13 +795,100 @@
       "logo": "radio-zlote-przeboje.webp"
     },
     {
-      "id": "radio-na-stoku",
-      "name": "Radio Na Stoku",
-      "aliases": [
-        "Radio Na Stoku 94.8 FM",
-        "Radio Na Stoku 94,8 FM"
-      ],
-      "logo": "radio-na-stoku.webp"
+      "id": "radio-znin-fm",
+      "name": "Radio Żnin Fm",
+      "aliases": [],
+      "logo": "radio-znin-fm.webp"
+    },
+    {
+      "id": "radio-zw",
+      "name": "Radio Zw",
+      "aliases": [],
+      "logo": "radio-zw.webp"
+    },
+    {
+      "id": "radiofonia",
+      "name": "Radiofonia",
+      "aliases": [],
+      "logo": "radiofonia.webp"
+    },
+    {
+      "id": "rewalacje",
+      "name": "Rewalacje",
+      "aliases": [],
+      "logo": "rewalacje.webp"
+    },
+    {
+      "id": "rmf-classic",
+      "name": "Rmf Classic",
+      "aliases": [],
+      "logo": "rmf-classic.webp"
+    },
+    {
+      "id": "rmf-fm",
+      "name": "Rmf Fm",
+      "aliases": [],
+      "logo": "rmf-fm.webp"
+    },
+    {
+      "id": "rmf-maxxx",
+      "name": "Rmf Maxxx",
+      "aliases": [],
+      "logo": "rmf-maxxx.webp"
+    },
+    {
+      "id": "rock-radio",
+      "name": "Rock Radio",
+      "aliases": [],
+      "logo": "rock-radio.webp"
+    },
+    {
+      "id": "roxy-fm",
+      "name": "Roxy Fm",
+      "aliases": [],
+      "logo": "roxy-fm.webp"
+    },
+    {
+      "id": "studenckie-radio-zak",
+      "name": "Studenckie Radio Żak",
+      "aliases": [],
+      "logo": "studenckie-radio-zak.webp"
+    },
+    {
+      "id": "szczecin-fm-94-4",
+      "name": "Szczecin Fm 94 4",
+      "aliases": [],
+      "logo": "szczecin-fm-94-4.webp"
+    },
+    {
+      "id": "tok-fm",
+      "name": "Tok Fm",
+      "aliases": [],
+      "logo": "tok-fm.webp"
+    },
+    {
+      "id": "trendy-radio",
+      "name": "Trendy Radio",
+      "aliases": [],
+      "logo": "trendy-radio.webp"
+    },
+    {
+      "id": "uwm-fm",
+      "name": "Uwm Fm",
+      "aliases": [],
+      "logo": "uwm-fm.webp"
+    },
+    {
+      "id": "via-katolickie-radio-rzeszow",
+      "name": "Via - Katolickie Radio Rzeszów",
+      "aliases": [],
+      "logo": "via-katolickie-radio-rzeszow.webp"
+    },
+    {
+      "id": "zet-chilli",
+      "name": "Zet Chilli",
+      "aliases": [],
+      "logo": "zet-chilli.webp"
     }
   ]
 }
