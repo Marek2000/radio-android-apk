@@ -732,7 +732,9 @@
     {
       "id": "radio-vox-fm",
       "name": "Radio Vox Fm",
-      "aliases": [],
+      "aliases": [
+        "VOX FM Polska"
+      ],
       "logo": "radio-vox-fm.webp"
     },
     {
