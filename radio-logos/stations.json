@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-06",
+  "stations": [
+    {
+      "id": "radio-bialystok",
+      "name": "Radio Białystok",
+      "aliases": [
+        "Polskie Radio Białystok"
+      ],
+      "logo": "radio-bialystok.webp"
+    },
+    {
+      "id": "radio-opole",
+      "name": "Radio Opole",
+      "aliases": [
+        "Polskie Radio Opole"
+      ],
+      "logo": "radio-opole.webp"
+    },
+    {
+      "id": "radio-zlote-przeboje",
+      "name": "Radio Złote Przeboje",
+      "aliases": [
+        "Złote Przeboje",
+        "Radio Zlote Przeboje"
+      ],
+      "logo": "radio-zlote-przeboje.webp"
+    },
+    {
+      "id": "radio-na-stoku",
+      "name": "Radio Na Stoku",
+      "aliases": [
+        "Radio Na Stoku 94.8 FM",
+        "Radio Na Stoku 94,8 FM"
+      ],
+      "logo": "radio-na-stoku.webp"
+    }
+  ]
+}
