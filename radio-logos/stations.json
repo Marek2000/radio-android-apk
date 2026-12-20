@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-20",
   "stations": [
     {
       "id": "akademickie-radio-index",
@@ -79,6 +79,14 @@
       "name": "M C Radio",
       "aliases": [],
       "logo": "m-c-radio.webp"
+    },
+    {
+      "id": "meloradio",
+      "name": "MeloRadio",
+      "aliases": [
+        "MeloRadio Warszawa"
+      ],
+      "logo": "meloradio.webp"
     },
     {
       "id": "muzyczne-radio",
